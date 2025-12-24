@@ -8,7 +8,7 @@ import (
 func SetupRouter() *gin.Engine {
 
 	r := gin.Default()
-	r.GET("/test", controller.Test)
+	r.GET("/distance-cost", controller.DistanceCost)
 
 	return r
 }
